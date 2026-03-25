@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dentaland – Dental Laser & Implant Center | Thane West</title>
+  <meta name="description" content="Dentaland – Premier multi-speciality dental laser and implant center in Thane West. 29+ years, 4.8★ rated, Dr. Ranjeet & Dr. Bhavana Sharma."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <div class="preloader-logo">✦ Dentaland</div>
+    <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    <div class="preloader-text">Crafting your smile experience…</div>
+  </div>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <div class="logo-mark">✦</div>
+      <div class="logo-text">
+        <span class="logo-main">Dentaland</span>
+        <span class="logo-sub">Dental Laser & Implant Center</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#doctors">Team</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="nav-phone">
+        <span class="phone-icon">📞</span>
+        <span>088797 96642</span>
+      </div>
+      <a href="#contact" class="nav-btn">Book Appointment</a>
+      <button class="hamburger" id="hamburger">
+        <div class="h-bar"></div><div class="h-bar"></div><div class="h-bar"></div>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home">Home</a><a href="#about">About</a>
+    <a href="#services">Services</a><a href="#gallery">Gallery</a>
+    <a href="#doctors">Team</a><a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:08879796642" class="mob-cta">📞 Call Now</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-video-wrap">
+    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1800&q=80&fit=crop" alt="Modern dental clinic" class="hero-bg-img"/>
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-dot"></span>
+      <span>Thane's Most Trusted Dental Care Since 1996</span>
+    </div>
+    <h1 class="hero-title">
+      Where <em>Science</em><br>Meets the Art<br>of <span class="gradient-text">Beautiful Smiles</span>
+    </h1>
+    <p class="hero-desc">Multi-speciality Dental Laser & Implant Center · Thane West<br>Advanced technology. Compassionate care. Life-changing results.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-gold">Book Free Consultation</a>
+      <button class="btn-play" id="playVideoBtn">
+        <div class="play-circle">▶</div>
+        <span>Watch Our Story</span>
+      </button>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/272px-Google_2015_logo.svg.png" alt="Google" class="trust-logo">
+        <div class="trust-stars">★★★★★</div>
+        <div class="trust-val">4.8 · 6,000+ reviews</div>
+      </div>
+      <div class="trust-div"></div>
+      <div class="trust-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Practo_logo.png/200px-Practo_logo.png" alt="Practo" class="trust-logo">
+        <div class="trust-stars">★★★★★</div>
+        <div class="trust-val">5.0 · 6,011 votes</div>
+      </div>
+      <div class="trust-div"></div>
+      <div class="trust-item">
+        <div class="trust-years">29<sup>+</sup></div>
+        <div class="trust-val">Years of Excellence</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-cue">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- VIDEO MODAL -->
+<div class="video-modal" id="videoModal">
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-body">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="video-container">
+      <iframe id="videoFrame" width="100%" height="100%"
+        src="" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen title="Dental clinic tour"></iframe>
+    </div>
+  </div>
+</div>
+
+<!-- STATS STRIP -->
+<div class="stats-strip">
+  <div class="stats-inner">
+    <div class="stat-block">
+      <span class="stat-num" data-target="29">0</span><span class="stat-suf">+</span>
+      <span class="stat-lbl">Years Experience</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-block">
+      <span class="stat-num" data-target="6000">0</span><span class="stat-suf">+</span>
+      <span class="stat-lbl">Happy Patients</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-block">
+      <span class="stat-num" data-target="14">0</span><span class="stat-suf">+</span>
+      <span class="stat-lbl">Specialties</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-block">
+      <span class="stat-num" data-target="48">4.</span><span class="stat-suf">★</span>
+      <span class="stat-lbl">Google Rating</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-block">
+      <span class="stat-num" data-target="2">0</span><span class="stat-suf"> Doctors</span>
+      <span class="stat-lbl">Expert Specialists</span>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-images fade-in">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=700&q=85&fit=crop" alt="Dental clinic interior"/>
+          <div class="img-badge">
+            <span class="badge-num">4.8★</span>
+            <span class="badge-txt">Google Rated</span>
+          </div>
+        </div>
+        <div class="about-img-stack">
+          <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=400&q=85&fit=crop" alt="Dentist at work"/>
+          <img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=400&q=85&fit=crop" alt="Modern dental equipment"/>
+        </div>
+        <div class="about-exp-badge">
+          <div class="exp-num">29</div>
+          <div class="exp-txt">Years of<br>Excellence</div>
+        </div>
+      </div>
+      <div class="about-text fade-in">
+        <div class="section-eyebrow">About Dentaland</div>
+        <h2 class="section-title">Thane's Premier<br>Dental Destination<br><em>Since 1996</em></h2>
+        <p class="body-p">Founded by <strong>Dr. Ranjeet Sharma</strong> and <strong>Dr. Bhavana Sharma</strong>, Dentaland has been Thane's most trusted dental care center for nearly three decades. We combine cutting-edge laser dentistry, digital diagnostics, and compassionate care under one roof.</p>
+        <p class="body-p">Whether you need a simple cleaning or a complete smile transformation, our team ensures every visit is comfortable, transparent, and results-driven — making us the preferred choice for thousands of families in Thane West.</p>
+        <div class="about-features">
+          <div class="af-item"><div class="af-icon">⚡</div><div><strong>Laser Dentistry</strong><p>Painless, precise treatments with faster recovery</p></div></div>
+          <div class="af-item"><div class="af-icon">🔬</div><div><strong>Digital X-Rays</strong><p>90% less radiation, instant high-res imaging</p></div></div>
+          <div class="af-item"><div class="af-icon">🏆</div><div><strong>Award-Winning</strong><p>Consistently rated best clinic in Thane West</p></div></div>
+          <div class="af-item"><div class="af-icon">🦷</div><div><strong>14+ Specialties</strong><p>Complete multi-speciality care in one clinic</p></div></div>
+        </div>
+        <a href="#services" class="btn-teal">Explore Our Services →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-bg-deco"></div>
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">What We Offer</div>
+      <h2 class="section-title">Comprehensive Dental<br><em>Services & Treatments</em></h2>
+      <p class="section-sub">From routine checkups to complex reconstructions — all under one expert roof.</p>
+    </div>
+    <div class="services-grid">
+      <div class="srv-card fade-in" data-delay="0">
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=500&q=80&fit=crop" alt="Dental Implants"/></div>
+        <div class="srv-body">
+          <div class="srv-num">01</div>
+          <h3>Dental Implants</h3>
+          <p>Permanent, titanium-rooted tooth replacements that look, feel, and function like your natural teeth.</p>
+          <div class="srv-tag popular">Most Popular</div>
+        </div>
+      </div>
+      <div class="srv-card fade-in" data-delay="80">
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=500&q=80&fit=crop" alt="Laser Dentistry"/></div>
+        <div class="srv-body">
+          <div class="srv-num">02</div>
+          <h3>Laser Dentistry</h3>
+          <p>Advanced soft-tissue and hard-tissue laser treatments — faster healing, less pain, minimal bleeding.</p>
+        </div>
+      </div>
+      <div class="srv-card fade-in" data-delay="160">
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=500&q=80&fit=crop" alt="Smile Design"/></div>
+        <div class="srv-body">
+          <div class="srv-num">03</div>
+          <h3>Smile Design</h3>
+          <p>Full cosmetic makeovers using veneers, crowns, whitening, and contouring for your perfect smile.</p>
+        </div>
+      </div>
+      <div class="srv-card fade-in" data-delay="0">
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1629909615957-be38d48fbbe4?w=500&q=80&fit=crop" alt="Root Canal"/></div>
+        <div class="srv-body">
+          <div class="srv-num">04</div>
+          <h3>Root Canal Treatment</h3>
+          <p>Comfortable, single-sitting RCT procedures that save your natural tooth and eliminate pain.</p>
+        </div>
+      </div>
+      <div class="srv-card fade-in" data-delay="80">
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1598256989022-5f3c59e5b879?w=500&q=80&fit=crop" alt="Orthodontics"/></div>
+        <div class="srv-body">
+          <div class="srv-num">05</div>
+          <h3>Orthodontics</h3>
+          <p>Braces and clear aligners to straighten teeth beautifully for children, teens, and adults.</p>
+        </div>
+      </div>
+      <div class="srv-card fade-in" data-delay="160">
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?w=500&q=80&fit=crop" alt="Teeth Whitening"/></div>
+        <div class="srv-body">
+          <div class="srv-num">06</div>
+          <h3>Teeth Whitening</h3>
+          <p>Professional in-office whitening treatments that brighten your smile by up to 8 shades.</p>
+        </div>
+      </div>
+    </div>
+    <div class="services-more fade-in">
+      <p>Also offering: Crowns & Bridges · Gum Treatment · Pediatric Dentistry · Dentures · Oral Surgery · Scaling & Polishing</p>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO SHOWCASE -->
+<section class="video-showcase">
+  <div class="vs-left fade-in">
+    <div class="section-eyebrow light">Clinic Tour</div>
+    <h2 class="section-title light">Experience the<br>Dentaland<br><em>Difference</em></h2>
+    <p class="body-p light">Step inside our state-of-the-art clinic in Thane West. See the technology, feel the warmth, and understand why thousands of patients trust us year after year.</p>
+    <div class="vs-points">
+      <div class="vs-pt"><span>✓</span> Ultra-modern operatories</div>
+      <div class="vs-pt"><span>✓</span> Strict sterilization protocols</div>
+      <div class="vs-pt"><span>✓</span> Digital panoramic X-rays</div>
+      <div class="vs-pt"><span>✓</span> Child-friendly environment</div>
+    </div>
+    <button class="btn-gold" id="playVideo2">▶ Play Clinic Tour</button>
+  </div>
+  <div class="vs-right fade-in">
+    <div class="vs-video-thumb" id="vsThumb">
+      <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=900&q=85&fit=crop" alt="Clinic Interior"/>
+      <div class="vs-play-btn" id="vsPlayBtn">
+        <div class="vs-play-ring"></div>
+        <div class="vs-play-icon">▶</div>
+      </div>
+      <div class="vs-label">Dentaland Clinic Tour · Thane West</div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">Our Clinic</div>
+      <h2 class="section-title">Inside <em>Dentaland</em></h2>
+      <p class="section-sub">A modern, welcoming space designed for your comfort and confidence.</p>
+    </div>
+    <div class="gallery-grid fade-in">
+      <div class="gal-item gi-large">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=85&fit=crop&crop=center" alt="Dental clinic reception"/>
+        <div class="gal-overlay"><span>Reception & Waiting Area</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&q=85&fit=crop" alt="Dental operatory"/>
+        <div class="gal-overlay"><span>Operatory Suite</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=600&q=85&fit=crop" alt="Dental procedure"/>
+        <div class="gal-overlay"><span>Advanced Procedures</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=600&q=85&fit=crop" alt="Sterilization room"/>
+        <div class="gal-overlay"><span>Sterilization Unit</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600&q=85&fit=crop" alt="Smile consultation"/>
+        <div class="gal-overlay"><span>Smile Consultation</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1629909615957-be38d48fbbe4?w=600&q=85&fit=crop" alt="Dental X-ray"/>
+        <div class="gal-overlay"><span>Digital X-Ray Suite</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section class="doctors" id="doctors">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">Expert Team</div>
+      <h2 class="section-title">Meet Your <em>Smile Specialists</em></h2>
+      <p class="section-sub">Compassionate, highly qualified dental surgeons dedicated to transforming lives through better oral health.</p>
+    </div>
+    <div class="doctors-grid">
+      <div class="doc-card fade-in">
+        <div class="doc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&q=85&fit=crop&crop=face" alt="Dr. Ranjeet Sharma"/>
+          <div class="doc-img-badge">BDS · 29+ yrs</div>
+        </div>
+        <div class="doc-body">
+          <h3>Dr. Ranjeet Sharma</h3>
+          <span class="doc-title">Senior Dental Surgeon & Director</span>
+          <p>A pioneer in laser dentistry and implantology in Thane, Dr. Ranjeet is known for thorough consultations, precise execution, and deeply patient-centered care. He has transformed thousands of smiles since 1996.</p>
+          <div class="doc-specialties">
+            <span>Implantology</span><span>Laser Surgery</span><span>Cosmetic Dentistry</span>
+          </div>
+          <div class="doc-social">
+            <a href="#" class="doc-soc-btn">Book with Dr. Ranjeet →</a>
+          </div>
+        </div>
+      </div>
+      <div class="doc-card fade-in" data-delay="120">
+        <div class="doc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&q=85&fit=crop&crop=face" alt="Dr. Bhavana Sharma"/>
+          <div class="doc-img-badge">BDS · Senior Surgeon</div>
+        </div>
+        <div class="doc-body">
+          <h3>Dr. Bhavana Sharma</h3>
+          <span class="doc-title">Senior Dental Surgeon & Co-Director</span>
+          <p>Celebrated for her extraordinary gentleness and precision, Dr. Bhavana has earned unwavering loyalty from generations of families. Patients travel from across Thane specifically for her exceptional care.</p>
+          <div class="doc-specialties">
+            <span>Root Canal</span><span>Orthodontics</span><span>Smile Design</span>
+          </div>
+          <div class="doc-social">
+            <a href="#" class="doc-soc-btn">Book with Dr. Bhavana →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS / WHY US -->
+<section class="why-us">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">Why Choose Us</div>
+      <h2 class="section-title">The Dentaland<br><em>Promise</em></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-in" data-delay="0">
+        <div class="why-icon-wrap"><span class="why-icon">🔬</span></div>
+        <h3>Cutting-Edge Technology</h3>
+        <p>Latest laser systems, digital X-rays, CAD/CAM crowns, and 3D imaging for unmatched precision and outcomes.</p>
+      </div>
+      <div class="why-card fade-in" data-delay="100">
+        <div class="why-icon-wrap"><span class="why-icon">💎</span></div>
+        <h3>Pain-Free Treatments</h3>
+        <p>Advanced anaesthesia techniques and laser precision mean most procedures are completely comfortable.</p>
+      </div>
+      <div class="why-card fade-in" data-delay="200">
+        <div class="why-icon-wrap"><span class="why-icon">🏅</span></div>
+        <h3>Transparent Pricing</h3>
+        <p>Clear treatment plans with upfront pricing. No hidden costs. EMI options available. Starting ₹450.</p>
+      </div>
+      <div class="why-card fade-in" data-delay="300">
+        <div class="why-icon-wrap"><span class="why-icon">🛡️</span></div>
+        <h3>Strict Hygiene Protocols</h3>
+        <p>Hospital-grade sterilization. Single-use instruments. Strict bio-safety standards you can see and trust.</p>
+      </div>
+      <div class="why-card fade-in" data-delay="0">
+        <div class="why-icon-wrap"><span class="why-icon">⏱️</span></div>
+        <h3>No Long Waits</h3>
+        <p>Appointments are honoured. Efficient scheduling means you're seen within 15 minutes of your slot.</p>
+      </div>
+      <div class="why-card fade-in" data-delay="100">
+        <div class="why-icon-wrap"><span class="why-icon">👨‍👩‍👧‍👦</span></div>
+        <h3>Family-Friendly</h3>
+        <p>We treat patients from 3 to 93. Child-friendly approach, senior care expertise, full family dentistry.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE/AFTER + TREATMENT VIDEO -->
+<section class="treatment-showcase">
+  <div class="container">
+    <div class="ts-grid">
+      <div class="ts-left fade-in">
+        <div class="section-eyebrow">Patient Transformations</div>
+        <h2 class="section-title">Real Smiles.<br><em>Real Results.</em></h2>
+        <p class="body-p">See the life-changing results our patients experience. From single-tooth implants to complete smile makeovers — every transformation is a story of renewed confidence.</p>
+        <div class="ba-cards">
+          <div class="ba-card">
+            <div class="ba-label">Smile Design + Veneers</div>
+            <div class="ba-result">✓ Completed in 3 visits</div>
+          </div>
+          <div class="ba-card">
+            <div class="ba-label">Full Implant Restoration</div>
+            <div class="ba-result">✓ Permanent solution</div>
+          </div>
+          <div class="ba-card">
+            <div class="ba-label">Invisalign Orthodontics</div>
+            <div class="ba-result">✓ 12-month treatment</div>
+          </div>
+        </div>
+      </div>
+      <div class="ts-right fade-in">
+        <div class="ts-video-card">
+          <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=700&q=85&fit=crop" alt="Smile transformation"/>
+          <div class="ts-play" id="tsPlay">
+            <div class="ts-play-icon">▶</div>
+          </div>
+          <div class="ts-caption">
+            <span>Treatment Process Walk-through</span>
+            <small>3 min · Patient Journey</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">Patient Stories</div>
+      <h2 class="section-title">6,000+ Reasons to<br><em>Trust Dentaland</em></h2>
+      <div class="rating-row">
+        <div class="rating-score">4.8</div>
+        <div class="rating-detail">
+          <div class="rating-stars">★★★★★</div>
+          <div class="rating-platforms">
+            <span>Google · 6,000+ reviews</span>
+            <span>Practo · 5.0 · 6,011 votes</span>
+            <span>Facebook · 5.0 · 3 reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-slider fade-in">
+      <div class="reviews-track" id="reviewsTrack">
+
+        <div class="rev-card">
+          <div class="rev-quote">"</div>
+          <p>Dr. Ranjeet explained everything very elaborately and transparently. For a dental consultation to be almost half an hour — he addressed all my doubts. I was very scared but he made me totally comfortable. Even the staff was very helpful. Highly recommend!</p>
+          <div class="rev-footer">
+            <div class="rev-av" style="background:#0A5F5F">P</div>
+            <div><strong>Priya Mehta</strong><br><small>Root Canal Treatment · ★★★★★</small></div>
+          </div>
+        </div>
+
+        <div class="rev-card">
+          <div class="rev-quote">"</div>
+          <p>Been a patient of Dr. Ranjeet and Dr. Bhavana for almost 20 years now. I was a kid when I first visited Dentaland. It has always been an extremely smooth and pleasant experience. The fillings are perfect and last forever. This is a family institution for us.</p>
+          <div class="rev-footer">
+            <div class="rev-av" style="background:#C9A96E">A</div>
+            <div><strong>Ankit Shah</strong><br><small>Long-term Patient · ★★★★★</small></div>
+          </div>
+        </div>
+
+        <div class="rev-card">
+          <div class="rev-quote">"</div>
+          <p>I had been to Dentaland for my mother's dental implant treatment. Being 70+, she was very apprehensive. But Dr. Ranjeet and Dr. Bhavana addressed all her concerns beautifully. Impressed with the safety protocols and the final outcome. Truly world-class care.</p>
+          <div class="rev-footer">
+            <div class="rev-av" style="background:#1A7A7A">R</div>
+            <div><strong>Rohit Kulkarni</strong><br><small>Implant Treatment · ★★★★★</small></div>
+          </div>
+        </div>
+
+        <div class="rev-card">
+          <div class="rev-quote">"</div>
+          <p>I recently underwent a dental implant and root canal procedure here. Dr. Bhavana exhibited remarkable expertise and precision, making me feel completely at ease. I was greeted with warmth and professionalism from the very first moment. Outstanding experience!</p>
+          <div class="rev-footer">
+            <div class="rev-av" style="background:#8B5A2B">S</div>
+            <div><strong>Sunita Tiwari</strong><br><small>Implant & RCT · ★★★★★</small></div>
+          </div>
+        </div>
+
+        <div class="rev-card">
+          <div class="rev-quote">"</div>
+          <p>Their ultra-modern equipment immediately confirmed I didn't need to worry. The doctor gave me very useful oral hygiene tips too. From booking to the final procedure, everything was smooth. An ideal place for anyone wanting world-class dental treatment in Thane.</p>
+          <div class="rev-footer">
+            <div class="rev-av" style="background:#2D6A6A">V</div>
+            <div><strong>Vijay Nair</strong><br><small>Scaling & Checkup · ★★★★★</small></div>
+          </div>
+        </div>
+
+        <div class="rev-card">
+          <div class="rev-quote">"</div>
+          <p>Got my wisdom tooth extracted and a root canal done. Both procedures were completely painless. The clinic is spotlessly clean, the staff is warm and professional. Dr. Ranjeet took time to explain the post-procedure care in detail. Could not be happier!</p>
+          <div class="rev-footer">
+            <div class="rev-av" style="background:#5A6A2D">N</div>
+            <div><strong>Neha Desai</strong><br><small>Extraction & RCT · ★★★★★</small></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="reviews-nav">
+        <button class="rnav-btn" id="revPrev">←</button>
+        <div class="rnav-dots" id="revDots"></div>
+        <button class="rnav-btn" id="revNext">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT FORM -->
+<section class="appointment" id="contact">
+  <div class="container">
+    <div class="appt-grid">
+      <div class="appt-left fade-in">
+        <div class="section-eyebrow">Book an Appointment</div>
+        <h2 class="section-title">Start Your<br>Smile Journey<br><em>Today</em></h2>
+        <div class="appt-info">
+          <div class="ai-item">
+            <div class="ai-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <p>Ground Floor, Infinity, Ashar Residency<br>13, Gladys Alwares Rd, Off Pokhran Rd No.2<br>Next to China Bistro, Thane West – 400601</p>
+            </div>
+          </div>
+          <div class="ai-item">
+            <div class="ai-icon">📞</div>
+            <div><strong>Phone</strong><a href="tel:08879796642">088797 96642</a></div>
+          </div>
+          <div class="ai-item">
+            <div class="ai-icon">🕐</div>
+            <div><strong>Hours</strong><p>Monday – Sunday · 10:00 AM – 10:00 PM</p></div>
+          </div>
+          <div class="ai-item">
+            <div class="ai-icon">💰</div>
+            <div><strong>Consultation</strong><p>Starting at ₹450 · EMI Available</p></div>
+          </div>
+        </div>
+        <div class="appt-map-preview">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&q=80&fit=crop" alt="Thane West area"/>
+          <a href="https://maps.google.com/?q=Dentaland+Ashar+Residency+Thane+West" target="_blank" class="map-link-btn">📍 Open in Google Maps</a>
+        </div>
+      </div>
+      <div class="appt-right fade-in">
+        <div class="appt-form-card">
+          <h3>Request an Appointment</h3>
+          <p>We'll confirm within 2 hours during clinic hours.</p>
+          <form class="appt-form" id="apptForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name *</label>
+                <input type="text" placeholder="Your full name" required/>
+              </div>
+              <div class="form-group">
+                <label>Phone Number *</label>
+                <input type="tel" placeholder="+91 XXXXX XXXXX" required/>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="your@email.com"/>
+              </div>
+              <div class="form-group">
+                <label>Preferred Date</label>
+                <input type="date"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Treatment Needed</label>
+              <select>
+                <option value="">Select a treatment</option>
+                <option>Dental Implants</option>
+                <option>Root Canal Treatment</option>
+                <option>Laser Dentistry</option>
+                <option>Smile Design</option>
+                <option>Orthodontics / Braces</option>
+                <option>Teeth Whitening</option>
+                <option>Crowns & Bridges</option>
+                <option>Gum Treatment</option>
+                <option>General Checkup</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message / Concern</label>
+              <textarea rows="3" placeholder="Describe your dental concern (optional)"></textarea>
+            </div>
+            <button type="submit" class="btn-gold full-width">Confirm Appointment →</button>
+            <p class="form-note">By submitting, you agree to be contacted by Dentaland at the number provided.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-glow"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-mark gold">✦</span>
+          <div>
+            <div class="footer-logo-name">Dentaland</div>
+            <div class="footer-logo-sub">Dental Laser & Implant Center</div>
+          </div>
+        </div>
+        <p>Thane's most trusted dental clinic since 1996. Where science meets the art of beautiful smiles.</p>
+        <div class="footer-rating">
+          <span>⭐ 4.8 Google</span>
+          <span>⭐ 5.0 Practo</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#services">Dental Implants</a>
+        <a href="#services">Laser Dentistry</a>
+        <a href="#services">Root Canal</a>
+        <a href="#services">Smile Design</a>
+        <a href="#services">Orthodontics</a>
+        <a href="#services">All Services</a>
+      </div>
+      <div class="footer-col">
+        <h4>Clinic</h4>
+        <a href="#about">About Dentaland</a>
+        <a href="#doctors">Our Doctors</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Patient Reviews</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:08879796642">📞 088797 96642</a>
+        <p class="footer-addr">Ground Floor, Infinity, Ashar Residency, 13 Gladys Alwares Rd, Off Pokhran Rd No.2, Thane West 400601</p>
+        <p>🕐 Mon–Sun · 10am–10pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Dentaland Dental Laser & Implant Center, Thane. All rights reserved.</span>
+      <span>Designed for better smiles in Thane 🦷</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING CALL BUTTON -->
+<a href="tel:08879796642" class="float-call">
+  <span class="float-icon">📞</span>
+  <span class="float-text">Call Now</span>
+</a>
+
+<!-- SUCCESS TOAST -->
+<div class="toast" id="toast">
+  <span>✅ Appointment request sent! We'll contact you shortly.</span>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
